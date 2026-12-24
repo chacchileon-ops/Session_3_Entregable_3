@@ -1,0 +1,14 @@
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\bin\Debug\net8.0\DelegadoEvento.exe
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\bin\Debug\net8.0\DelegadoEvento.deps.json
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\bin\Debug\net8.0\DelegadoEvento.runtimeconfig.json
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\bin\Debug\net8.0\DelegadoEvento.dll
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\bin\Debug\net8.0\DelegadoEvento.pdb
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\DelegadoEvento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\DelegadoEvento.AssemblyInfoInputs.cache
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\DelegadoEvento.AssemblyInfo.cs
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\DelegadoEvento.csproj.CoreCompileInputs.cache
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\DelegadoEvento.dll
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\refint\DelegadoEvento.dll
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\DelegadoEvento.pdb
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\DelegadoEvento.genruntimeconfig.cache
+C:\Users\cchacchi\source\repos\DelegadoEvento\DelegadoEvento\obj\Debug\net8.0\ref\DelegadoEvento.dll
